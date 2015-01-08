@@ -8,20 +8,20 @@ Options that can be use when instantiating the plugin.
                     imageContainer : '.thumb-container'
                 });
 #+END_EXAMPLE
- | Name                 | Type      | Default  | Description  |
- | backdrop             | Boolean   | true      |   |
- | keyboard             | Boolean   | true      |   |
- | show                 | Boolean   | false     |   |
- | template             | String    | #gallery-template     |   |
- | modalContainer       | String    | #liquid-modal-gallery |   |
- | galleryContainer     | Boolean   |   |   |
- | imageContainer       | String    |   |   |
- | listContainer        | String    |   |   |
- | previewContainer     | String    |   |   |
- | gridClass            | String    |   |   |
- | toggle               | String    |   |   |
- | isContinousScrolling | Boolean   |   |   |
-
+ | Name                 | Type      | Default                               | Description  |
+ |----------------------+-----------+---------------------------------------+--------------|
+ | backdrop             | Boolean   | true                                  | Bootstrap Modal Option  |
+ | keyboard             | Boolean   | true                                  | Bootstrap Modal Option  |
+ | show                 | Boolean   | false                                 | Bootstrap Modal Option  |
+ | template             | String    | #gallery-template                     | template id  |
+ | modalContainer       | String    | #liquid-modal-gallery                 | Modal Container  |
+ | galleryContainer     | String    | #liquid-gallery                       | Container for the gallery  |
+ | imageContainer       | String    | .thumb-containe                       | image class  |
+ | listContainer        | String    | #list-container                       | *use for list container  |
+ | previewContainer     | String    | #preview-container                    | *use for List preview pane  |
+ | gridClass            | String    | col-lg-4 col-md-4 col-sm-4 col-xs-12  | use for grid toggle class  |
+ | toggle               | String    | #switcher                             | switchers button id  |
+ | isContinousScrolling | Boolean   | true                                  |   |
 
 ** Methods
 
