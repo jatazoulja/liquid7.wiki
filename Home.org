@@ -24,12 +24,16 @@ Options that can be use when instantiating the plugin.
  | isContinousScrolling | Boolean   | true                                  |   |
 
 ** Methods
-
-| Name          | Type          | Default  | Description  |
-| col 3 is      | right-aligned | $1600 | fdhskjhf khksjh fkshfd |
-| col 2 is      | centered      |   $12 | bdsjsg jsadj sajdhkbcak kashdkj bc |
-| zebra stripes | are neat      |    $1 | b ysa uyisabsksfdmj hb |
-
+After instantiating the gallery you may call this methods.
+#+BEGIN_EXAMPLE 
+                liquid.next()
+#+END_EXAMPLE
+ | Name                 | parameters | Description  |
+ |----------------------+------------+--------------|
+ | next                 | None       | Next Slide  |
+ | prev                 | None       | Previous Slide  |
+ | open                 | None       | open gallery  |
+ | close                | None       | close gallery  |
 
 ** Events
 
