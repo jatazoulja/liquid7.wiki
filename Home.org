@@ -1,9 +1,27 @@
 ** Options
+Options that can be use when instantiating the plugin.
+#+BEGIN_EXAMPLE 
+                window.liquid = new $('#liquid-modal-gallery').Liquid7({
+                    template : '#gallery-template', // templatecontainer
+                    modalContainer : '#liquid-modal-gallery', // containers of the modal
+                    galleryContainer : '#liquid-gallery', // containst the set of images
+                    imageContainer : '.thumb-container'
+                });
+#+END_EXAMPLE
+ | Name                 | Type      | Default  | Description  |
+ | backdrop             | Boolean   | true      |   |
+ | keyboard             | Boolean   | true      |   |
+ | show                 | Boolean   | false     |   |
+ | template             | String    | #gallery-template     |   |
+ | modalContainer       | String    | #liquid-modal-gallery |   |
+ | galleryContainer     | Boolean   |   |   |
+ | imageContainer       | String    |   |   |
+ | listContainer        | String    |   |   |
+ | previewContainer     | String    |   |   |
+ | gridClass            | String    |   |   |
+ | toggle               | String    |   |   |
+ | isContinousScrolling | Boolean   |   |   |
 
-| Name          | Type          | Default  | Description  |
-| col 3 is      | right-aligned | $1600 | fdhskjhf khksjh fkshfd |
-| col 2 is      | centered      |   $12 | bdsjsg jsadj sajdhkbcak kashdkj bc |
-| zebra stripes | are neat      |    $1 | b ysa uyisabsksfdmj hb |
 
 ** Methods
 
